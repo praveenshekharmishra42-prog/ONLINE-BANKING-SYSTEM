@@ -1,0 +1,4 @@
+# Copy to src/db.properties for local development. Never commit real credentials.
+db.url=jdbc:mysql://localhost:3306/online_banking?sslMode=DISABLED&allowPublicKeyRetrieval=true
+db.user=YOUR_LOCAL_DB_USER
+db.password=YOUR_LOCAL_DB_PASSWORD

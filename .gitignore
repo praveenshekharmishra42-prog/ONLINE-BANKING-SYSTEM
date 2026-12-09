@@ -1,0 +1,12 @@
+build/
+dist/
+nbproject/private/
+*.class
+
+# Local secrets and generated output
+src/db.properties
+.env
+*.log
+build/
+dist/
+nbproject/private/

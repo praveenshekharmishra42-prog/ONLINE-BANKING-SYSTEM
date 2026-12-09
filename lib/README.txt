@@ -1,0 +1,1 @@
+Place the official MySQL Connector/J JAR here and name it mysql-connector-j.jar. Do not commit vendor binaries if your course rules prohibit them. Update nbproject/project.properties if you use another path.
